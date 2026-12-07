@@ -15,20 +15,13 @@ footer{padding:52px var(--pad) 28px}.footer-top{display:flex;align-items:center;
 @media(max-width:750px){.nav a:nth-child(-n+2){display:none}.hero{min-height:auto}.hero h1{font-size:clamp(59px,13vw,98px)}.platforms{grid-template-columns:1fr}.platforms a+a{border-left:0;border-top:1px solid var(--line)}.platforms a{padding:12px 16px}.split,.concept{grid-template-columns:1fr}.tiles,.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{min-height:205px;padding:16px}.tiles .tile:last-child{grid-column:1/-1}.concept-visual{position:relative;top:auto;min-height:360px}.memorial img{width:min(65%,235px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}.scene,.hero-copy,.tile img,.concept-visual img{transform:none!important}}
 
-/* The opening uses three independent layers, followed by a separate navigation strip. */
-header{position:absolute;inset:0 0 auto;background:linear-gradient(#080d0cd6,transparent);border:0;padding-top:28px}
-.hero{min-height:100svh;background:#142520;align-content:center;text-align:center;padding:110px var(--pad) 100px}
-.scene{inset:-15% 0 -26%;transform:translate3d(var(--drift,0px),var(--background,0px),0) scale(1.14)}
-.scene:after{background:linear-gradient(0deg,#101613 2%,transparent 48%,#0a16166a),linear-gradient(90deg,#0b17138a,#12291a26,#0717137d)}
-.scene video,.scene img{filter:saturate(.75) brightness(.79)}
-.hero-copy{max-width:none;position:relative;transform:translate3d(0,var(--foreground,0px),0)}
-.hero h1{font-size:clamp(65px,13vw,190px);line-height:.78;letter-spacing:-.09em;text-shadow:0 8px 54px #07120cd0}
-.hero h1 span{display:block;font-size:clamp(18px,3.2vw,45px);letter-spacing:-.04em;line-height:1.6}
-.hero h1 em{color:#e9f4d9;white-space:nowrap}
-.hero .eyebrow{margin-bottom:25px}
-.hero p:not(.eyebrow){margin:38px auto 0;text-shadow:0 2px 8px #010805}
-.hero-controls{position:absolute;bottom:27px;right:var(--pad);margin:0;gap:6px;flex-wrap:wrap;justify-content:end}
-.scroll-cue{position:absolute;bottom:32px;left:var(--pad);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#e6f1db}
+header{padding-block:clamp(15px,2vw,24px)}
+.hero{min-height:min(770px,100svh);padding-top:clamp(68px,10vh,120px)}
+.hero h1{font-size:clamp(62px,10vw,145px);text-shadow:0 6px 35px #07120c80}
+.hero-copy-inner{max-width:880px}
+.hero-controls{display:flex;gap:8px;flex-wrap:wrap}
+.platforms a{padding:clamp(13px,2vw,26px)}
+@media(max-width:750px){.hero{min-height:auto;padding-top:68px}.hero h1{font-size:clamp(52px,13vw,98px)}}
 .atmosphere{position:absolute;inset:-35%;z-index:-1;pointer-events:none;opacity:.86;transform:translate3d(0,var(--mist,0px),0);overflow:hidden}
 .atmosphere::before,.atmosphere::after{content:"";position:absolute;inset:-8%;background:conic-gradient(from 145deg at 62% 12%,transparent 0deg,#c8ef9866 16deg,transparent 29deg,#d6f4a956 46deg,transparent 62deg);mix-blend-mode:screen;filter:blur(17px);animation:light-sweep 6s ease-in-out infinite alternate}
 .atmosphere::after{inset:24% -25% -5%;background:radial-gradient(ellipse at 30% 75%,#c9eb9d66,transparent 44%),radial-gradient(ellipse at 60% 65%,#c5edbc58,transparent 34%);animation:mist-drift 8s ease-in-out infinite alternate}
@@ -38,9 +31,8 @@ header{position:absolute;inset:0 0 auto;background:linear-gradient(#080d0cd6,tra
 html[data-motion="on"] .hero-copy-inner{animation:title-arrival 1.2s cubic-bezier(.2,.7,.2,1) both}
 html[data-motion="off"] .atmosphere::before,html[data-motion="off"] .atmosphere::after{animation:none}
 html[data-motion="off"] .scene,html[data-motion="off"] .hero-copy,html[data-motion="off"] .atmosphere,html[data-motion="off"] [data-parallax] img{transform:none}
-.platforms{margin:0 var(--pad);transform:translateY(-1px);border-radius:0 0 12px 12px}.platforms a{padding:clamp(15px,2.8vw,38px)}
-@media(max-width:750px){.hero{min-height:96svh;padding-bottom:118px}.hero h1{font-size:clamp(42px,12vw,90px)}.hero-controls{bottom:21px}.scroll-cue{bottom:68px}.hero p:not(.eyebrow){margin-top:27px}.atmosphere{inset:-40% -90%}}
-@media(prefers-reduced-motion:reduce){html[data-motion="on"] .scene{transform:translate3d(var(--drift,0px),var(--background,0px),0) scale(1.14)!important}html[data-motion="on"] .hero-copy{transform:translateY(var(--foreground,0px))!important}}
+
+@media(prefers-reduced-motion:reduce){html[data-motion="on"] .scene{transform:translate3d(var(--drift,0px),var(--background,0px),0) scale(1.12)!important}html[data-motion="on"] .hero-copy{transform:translateY(var(--foreground,0px))!important}}
 </style>
 </head>
 <body id="top">
@@ -56,16 +48,15 @@ html[data-motion="off"] .scene,html[data-motion="off"] .hero-copy,html[data-moti
 <video muted loop playsinline preload="none" poster="https://vnwmedia.github.io/LiquidSoldier/img10.webp"><source src="https://vnwmedia.github.io/LiquidSoldier/bannervideo.mp4" type="video/mp4"></video>
 </div>
 <div class="atmosphere" aria-hidden="true"></div>
-<div class="hero-copy"><div class="hero-copy-inner"><p class="eyebrow">Our mission</p><h1 id="hero-title"><span>We are</span><em>Liquid Soldier.</em></h1>
+<div class="hero-copy"><div class="hero-copy-inner"><p class="eyebrow">Our mission</p><h1 id="hero-title">We are<br><em>Liquid Soldier.</em></h1>
 <p>Our mission is to build one of the world’s most trusted and innovative digital ecosystems, bringing together media, commerce, technology, entrepreneurship, and community on a single platform.</p></div></div>
-<a class="scroll-cue" href="#platforms">Explore ↓</a>
 <div class="hero-controls"><button type="button" id="motion-toggle" hidden></button><button type="button" id="video-toggle" hidden>Play background video</button></div>
-</section>
-<nav class="platforms" id="platforms" aria-label="Explore Liquid Soldier">
+<nav class="platforms" aria-label="Explore Liquid Soldier">
 <a href="https://liquidsoldier.com/social-media/"><strong>Social Media Platform</strong><span aria-hidden="true">↗</span><small>A world-class social media platform.</small></a>
 <a href="https://liquidsoldier.com/marketplace/"><strong>Marketplace</strong><span aria-hidden="true">↗</span><small>A trusted online marketplace.</small></a>
 <a href="https://liquidsoldier.com/franchising/"><strong>Franchising Opportunities</strong><span aria-hidden="true">↗</span><small>A franchise network that connects communities.</small></a>
 </nav>
+</section>
 
 <section class="section" id="difference">
 <div class="split"><h2>The Liquid Soldier <em>Difference.</em></h2><div><p>Empowering people through technology, commerce, and entrepreneurship by creating a world-class social media platform, a trusted online marketplace, and a franchise network that connects communities, fuels opportunity, drives innovation, and creates lasting value for generations to come.</p><a class="button" href="https://liquidsoldier.com/franchising/">Explore franchising ↗</a></div></div>
