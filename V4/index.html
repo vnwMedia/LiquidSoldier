@@ -110,6 +110,10 @@ footer{background:#071c31;color:white}footer .footer-top em,footer h3{color:#acd
 /* Keep the earlier book treatment out of the current Pages spread. */
 .book .spread{isolation:auto;background:transparent;overflow:visible}
 .book .spread::after{content:none}
+.hero{width:100%;min-height:100vh;min-height:100svh;align-content:center;grid-template-columns:minmax(0,1fr);padding-bottom:84px}
+.hero p:not(.eyebrow){margin-bottom:0}
+.hero-controls{position:absolute;right:var(--pad);bottom:20px;left:var(--pad);margin:0}
+@media(max-width:420px){.hero-controls button{padding:7px 9px;font-size:11px}.hero{padding-bottom:100px}}
 </style>
 </head>
 <body id="top" class="nav-revision nav-revision-4">
@@ -125,11 +129,6 @@ footer{background:#071c31;color:white}footer .footer-top em,footer h3{color:#acd
 <div class="hero-copy"><div class="hero-copy-inner"><p class="eyebrow">Liquid Soldier Community · Members — Count pending</p><h1 id="hero-title">We are<br><em>Liquid Soldier.</em></h1>
 <p>At Liquid Soldier, our mission is to build one of the world’s most trusted and innovative digital ecosystems—bringing together media, commerce, technology, entrepreneurship, and community on a single platform.</p></div></div>
 <div class="hero-controls"><button type="button" id="motion-toggle" hidden></button><button type="button" id="video-toggle" hidden>Play background video</button></div>
-<nav class="platforms" aria-label="Explore Liquid Soldier">
-<a href="#social-media"><strong>Social Media</strong><span aria-hidden="true">↓</span><small>Connect, Collaborate, and Create!</small></a>
-<a href="#marketplace"><strong>Marketplace</strong><span aria-hidden="true">↓</span><small>Shop, Sell, and Grow Together.</small></a>
-<a href="#franchising"><strong>Franchising</strong><span aria-hidden="true">↓</span><small>Own a Franchise. Build Your Future.</small></a>
-</nav>
 </section>
 <section class="section photo" id="ecosystem"><h2>The Liquid Soldier <em>Ecosystem</em></h2><div class="tree"><a class="branch" id="social-media" href="https://liquidsoldier.com/social-media/"><span class="node" style="--photo:url('../s1.jpg')"><svg aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="16" r="6"/><path d="M13 39v-3a11 11 0 0 1 22 0v3H13ZM12 12a5 5 0 1 0 0 10M9 26q-6 2-6 10h6M36 12a5 5 0 1 1 0 10M39 26q6 2 6 10h-6"/></svg></span><h3>Social Media</h3><strong>Connect, Collaborate, <span>and Create!</span></strong><p>Connect with others, share your ideas, build meaningful relationships and become part of a growing community.</p><span class="go">Explore Social Media ↗</span></a>
 <a class="branch" id="marketplace" href="https://liquidsoldier.com/marketplace/"><span class="node" style="--photo:url('../m1.jpg')"><svg aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 16h30l2 25H7l2-25ZM17 20v-8a7 7 0 0 1 14 0v8M18 29l4 4 8-8"/></svg></span><h3>Marketplace</h3><strong>Shop, Sell, <span>and Grow Together.</span></strong><p>Discover unique products, support businesses and explore opportunities to sell your own products within our growing marketplace.</p><span class="go">Explore Marketplace ↗</span></a>
