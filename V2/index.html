@@ -118,7 +118,9 @@ footer{background:#061a2d;padding:0 5% 26px}
 .foot-wrap{max-width:1280px;margin:auto}
 footer .footer-top{justify-content:flex-start;gap:30px;padding:48px 0 45px;border-color:#ffffff25}
 footer .footer-top h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.04em;line-height:1.08}
-footer .footer-top em{color:white;letter-spacing:-.045em}
+footer .footer-top h2 span{display:block;font-size:.58em;letter-spacing:-.025em;margin-bottom:.18em}
+footer .footer-top h2 em{font:italic 1.12em/1 Georgia,"Times New Roman",serif;color:white;letter-spacing:-.055em}
+@media(max-width:420px){footer .footer-top h2{font-size:6.9vw}}
 form.newsletter{margin-left:auto;display:flex;flex-wrap:wrap;width:min(410px,100%);gap:10px}
 .newsletter input{flex:1;min-width:0;padding:14px;border:1px solid #597086;border-radius:5px;background:#ffffff0b;color:white;font-size:15px}
 .newsletter input::placeholder{color:#b9c9d8}
@@ -158,7 +160,7 @@ footer a:hover{text-decoration:underline}
 <footer>
 <div class="foot-wrap">
 <div class="footer-top"><a href="./"><img src="../logo-original.webp" width="82" alt="Liquid Soldier"></a>
-<h2>Join Our<br><em>Liquid Soldier Army!</em></h2>
+<h2><span>Join Our</span> <em>Liquid Soldier</em> Army!</h2>
 <form class="newsletter" data-preview-message="Design preview only. Your email has not been submitted."><label hidden for="newsletter-10000c4">Email Address</label><input id="newsletter-10000c4" aria-label="Email Address" type="email" placeholder="Email Address" required=""><button class="button white" type="submit">Send</button><p class="form-status newsletter" role="status"></p></form></div>
 <div class="footer-groups"><div><h3>Company</h3><a href="https://staging.liquidsoldier.com/our-team/">Our Team</a>
 <a href="https://staging.liquidsoldier.com/about-us/">About Us</a>
